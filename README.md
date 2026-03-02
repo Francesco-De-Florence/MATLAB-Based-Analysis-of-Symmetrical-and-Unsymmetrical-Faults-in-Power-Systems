@@ -1,0 +1,2 @@
+# MATLAB-Based-Analysis-of-Symmetrical-and-Unsymmetrical-Faults-in-Power-Systems
+This project presents MATLAB-based modeling and simulation of power system faults, including symmetrical and unsymmetrical (LG, LL, LLG) faults. It computes fault currents, bus voltages, and sequence components using symmetrical component theory and impedance matrices, enabling detailed analysis of system behavior under fault conditions.
